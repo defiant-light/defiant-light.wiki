@@ -1,1 +1,1 @@
-Welcome to the defiant-light wiki!
+We'll organize this as we go along and things obviously become too messy.
